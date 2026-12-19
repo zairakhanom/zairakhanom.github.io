@@ -231,3 +231,4 @@ body{background-image:radial-gradient(rgba(217,154,160,.16) 1.2px,transparent 1.
 
 .photo img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
 .photo:not(.ph-img){min-height:0;display:block;padding:0}
+.photo img{position:relative;top:15px}
