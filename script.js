@@ -89,28 +89,3 @@
   cur=i>-1?i*2:0;
   paint();
 })();
-
-(function(){
-  var c=document.getElementById('trail');
-  if(!c||!window.matchMedia('(pointer:fine)').matches||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  var ctx=c.getContext('2d'),pts=[],raf=null,LIFE=650;
-  function size(){c.width=innerWidth;c.height=innerHeight;}
-  size();addEventListener('resize',size);
-  addEventListener('mousemove',function(e){
-    pts.push({x:e.clientX-1,y:e.clientY+1,t:performance.now()});
-    if(pts.length>60)pts.shift();
-    if(!raf)raf=requestAnimationFrame(draw);
-  });
-  function draw(now){
-    ctx.clearRect(0,0,c.width,c.height);
-    pts=pts.filter(function(p){return now-p.t<LIFE;});
-    ctx.lineCap='round';ctx.lineJoin='round';
-    for(var i=1;i<pts.length;i++){
-      var a=1-(now-pts[i].t)/LIFE;
-      ctx.strokeStyle='rgba(29,43,74,'+(a*.45).toFixed(3)+')';
-      ctx.lineWidth=1.2+a*2;
-      ctx.beginPath();ctx.moveTo(pts[i-1].x,pts[i-1].y);ctx.lineTo(pts[i].x,pts[i].y);ctx.stroke();
-    }
-    raf=pts.length?requestAnimationFrame(draw):null;
-  }
-})();
