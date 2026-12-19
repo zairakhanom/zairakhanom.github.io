@@ -13,6 +13,7 @@
 <body>
 <header class="topbar"><a href="#home" data-go="home" class="logo">Zaira Khanom</a></header>
 
+<canvas id="trail" aria-hidden="true"></canvas>
 <main class="stage">
 <div class="book" id="book" aria-live="polite">
 <div class="page left" id="pageL"><div class="inner"></div></div>
@@ -33,152 +34,107 @@
 
 <div id="source" hidden>
 <section data-page data-id="home-l">
-<div class="photo-wrap"><div class="tape t1"></div><div class="tape t2"></div>
-<div class="photo ph-img"><span>Add your photo: assets/zaira.jpg</span></div></div>
-<p class="note">a little look inside my sketchbook <svg class="doodle sparkle" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 C21 14 26 19 38 20 C26 21 21 26 20 38 C19 26 14 21 2 20 C14 19 19 14 20 2Z" fill="none" stroke="#1d2b4a" stroke-width="1.6" stroke-linejoin="round"/></svg></p>
+<svg class="deco clip" viewBox="0 0 30 80" aria-hidden="true"><path d="M10 40 V14 a7 7 0 0 1 14 0 V60 a11 11 0 0 1 -22 0 V20" fill="none" stroke="#8a9bb5" stroke-width="3" stroke-linecap="round"/></svg>
+<div class="photo-wrap"><div class="tape t1"></div><div class="tape t2"></div><div class="photo ph-img"><span>Add your photo: assets/zaira.jpg</span></div></div>
+<p class="note">that's me! <svg class="doodle arrow" viewBox="0 0 90 50" aria-hidden="true"><path d="M4 30 C25 5 55 5 80 24 M80 24 L66 18 M80 24 L72 38" fill="none" stroke="#1d2b4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+<div class="sticky y" style="--r:3deg"><span class="pin"></span>Currently: [what you are studying / making]</div>
+<svg class="deco coffee" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="none" stroke="#b58a5a" stroke-opacity=".28" stroke-width="7"/><circle cx="60" cy="60" r="38" fill="none" stroke="#b58a5a" stroke-opacity=".14" stroke-width="3"/></svg>
 </section>
 <section data-page data-id="home-r">
 <p class="kicker">UX design student</p>
-<h1>Hi, I'm Zaira.</h1>
+<h1><span class="circled">Hi</span>, I'm Zaira.</h1>
 <h2 class="tagline">Curious about people.<br>Always developing ideas.</h2>
 <p>I'm a UX design student interested in why people do what they do, and how design can improve their experiences.</p>
 <p class="ph">[Add one line: "I'm looking for UX design and UX research internships starting [month/year]."]</p>
 <p class="actions"><a href="#contents" data-go="contents" class="btn">Open the sketchbook</a> <a href="assets/Zaira-Khanom-CV.pdf" class="btn ghost" target="_blank" rel="noopener">View my CV</a></p>
-<p class="hint">Tip: use the arrow keys or click the page corners to flick through. <svg class="doodle butterfly" viewBox="0 0 60 50" aria-hidden="true"><path d="M30 25 C20 5 2 8 6 24 C8 34 20 36 30 27 C40 36 52 34 54 24 C58 8 40 5 30 25Z M30 20 V40" fill="none" stroke="#1d2b4a" stroke-width="1.6" stroke-linecap="round"/></svg></p>
+<p class="hint">psst: arrow keys, page corners and the tabs all flick through <svg class="doodle butterfly" viewBox="0 0 60 50" aria-hidden="true"><path d="M30 25 C20 5 2 8 6 24 C8 34 20 36 30 27 C40 36 52 34 54 24 C58 8 40 5 30 25Z M30 20 V40" fill="#f2c14e" fill-opacity=".45" stroke="#1d2b4a" stroke-width="1.8" stroke-linecap="round"/></svg></p>
+<svg class="doodle sparkle" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 C21 14 26 19 38 20 C26 21 21 26 20 38 C19 26 14 21 2 20 C14 19 19 14 20 2Z" fill="#f2c14e" fill-opacity=".55" stroke="#1d2b4a" stroke-width="1.8" stroke-linejoin="round"/></svg>
 </section>
 
 <section data-page data-id="contents-l">
-<h2>Inside my sketchbook</h2>
-<ol class="contents"><li><a href="#curiosity" data-go="curiosity"><span>01</span> Curiosity and Creativity</a></li><li><a href="#app" data-go="app"><span>02</span> App Design</a></li><li><a href="#food" data-go="food"><span>03</span> Food Waste Disposal Inquiry</a></li><li><a href="#puncs" data-go="puncs"><span>04</span> P.U.N.C.S</a></li></ol>
+<h2 class="underline-draw">Inside my sketchbook</h2>
+<p class="hand">pick a page to start &darr;</p>
+<div class="cards"><a class="card" href="#curiosity" data-go="curiosity"><div class="thumb">01</div><div><h3>Curiosity and Creativity</h3><p class="ph">[One-line hook: the question or surprise that drew people in]</p><span class="tag">Solo project</span></div></a><a class="card" href="#app" data-go="app"><div class="thumb">02</div><div><h3>App Design</h3><p class="ph">[One-line hook: what the app helps people do]</p><span class="tag">Solo project</span></div></a><a class="card" href="#food" data-go="food"><div class="thumb">03</div><div><h3>Food Waste Disposal Inquiry</h3><p class="ph">[One-line hook: the question you set out to answer]</p><span class="tag">Solo project</span></div></a><a class="card" href="#puncs" data-go="puncs"><div class="thumb">04</div><div><h3>P.U.N.C.S</h3><p class="ph">[One-line hook: the problem for the organisation]</p><span class="tag">Group project</span></div></a></div>
 </section>
 <section data-page data-id="contents-r">
 <h3>A note before you flip</h3>
-<p>Each project is a two-page spread: the story on the left, the process and decisions on the right. Everything here is my own work, and the project type (solo or group) is labelled on each spread.</p>
+<p>Each project is a two-page spread: the story on the left, the process and decisions on the right. All of it is my own work, and each spread says whether it was solo or a group project.</p>
+<div class="sticky-wall"><div class="sticky y" style="--r:-3deg"><span class="pin"></span>Start with: [your strongest project]</div><div class="sticky b" style="--r:2deg"><span class="pin"></span>Skills: research, prototyping, testing</div></div>
 <div class="ph-img short"><span>Add image: a favourite sketch or doodle</span></div>
-<p class="note">Group project: P.U.N.C.S. My individual contribution is described on its spread.</p>
+<svg class="deco star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L24 15 L37 15 L27 23 L31 36 L20 28 L9 36 L13 23 L3 15 L16 15Z" fill="#e8a0a0" fill-opacity=".6" stroke="#1d2b4a" stroke-width="1.6" stroke-linejoin="round"/></svg><svg class="deco coffee" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="none" stroke="#b58a5a" stroke-opacity=".28" stroke-width="7"/><circle cx="60" cy="60" r="38" fill="none" stroke="#b58a5a" stroke-opacity=".14" stroke-width="3"/></svg>
 </section>
 
-<section data-page data-id="curiosity-l">
-<p class="num">01</p>
-<h2>Curiosity and Creativity</h2>
-<p class="tags">UX Research · [add tags]</p>
-<p class="summary ph">Replace this with 2 sentences: the problem, who it was for, and what you made.</p>
-<dl class="facts">
-<dt>Type</dt><dd>Solo project</dd>
-<dt>For</dt><dd class="ph">[Course / brief name]</dd>
-<dt>When</dt><dd class="ph">[Month Year]</dd>
-<dt>My role</dt><dd class="ph">[What YOU did, e.g. research, synthesis, prototyping]</dd>
-<dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd>
-</dl>
-<div class="ph-img "><span>Add image: hero image or final design for Curiosity and Creativity</span></div>
-</section><section data-page data-id="curiosity-r">
-<h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
-<h3>Research</h3><p class="ph">[Lead with the insight, then mention the method: interviews, observation, survey...]</p>
-<div class="ph-img short"><span>Add image: research photo, sketch or synthesis</span></div>
-<h3>Key decisions</h3><p class="ph">[2-3 real decisions: the options you considered, what you chose and why.]</p>
+<section data-page data-id="curiosity-l"><p class="num">01</p><h2 class="underline-draw">Curiosity and Creativity</h2><p class="tags">UX Research · [add tags]</p><p class="summary ph">Replace with 2 sentences: the problem, who it was for, and what you made.</p><dl class="facts"><dt>Type</dt><dd>Solo project</dd><dt>For</dt><dd class="ph">[Course / brief name]</dd><dt>When</dt><dd class="ph">[Month Year]</dd>
+<dt>My role</dt><dd class="ph">[What YOU did]</dd><dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd></dl><div class="ph-img tall"><span>Add image: hero image</span></div><p class="margin-note">my favourite finding: [add]</p><svg class="deco star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L24 15 L37 15 L27 23 L31 36 L20 28 L9 36 L13 23 L3 15 L16 15Z" fill="#e8a0a0" fill-opacity=".6" stroke="#1d2b4a" stroke-width="1.6" stroke-linejoin="round"/></svg></section>
+<section data-page data-id="curiosity-r"><h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
+<h3>Research</h3><p class="ph">[Lead with the insight, then the method: interviews, observation, survey...]</p>
+<div class="sticky-wall"><div class="sticky y" style="--r:-3deg"><span class="pin"></span>Insight 1: [key finding]</div><div class="sticky b" style="--r:2deg"><span class="pin"></span>Insight 2: [key finding]</div><div class="sticky p" style="--r:-1deg"><span class="pin"></span>Insight 3: [key finding]</div></div>
+<h3>Key decisions</h3><p class="ph">[2-3 real decisions: options you considered, what you chose and why.]</p>
 <h3>Final design</h3><p class="ph">[Annotated screens or prototype, with the rationale.]</p>
 <div class="ph-img short"><span>Add image: final screens</span></div>
 <h3>Testing and outcome</h3><p class="ph">[What users said, what you changed, what you would measure if it shipped.]</p>
 <h3>Reflection</h3><p class="ph">[What you would do differently and why.]</p>
-<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p>
-</section><section data-page data-id="app-l">
-<p class="num">02</p>
-<h2>App Design</h2>
-<p class="tags">UX Design · UI · Prototyping</p>
-<p class="summary ph">Replace this with 2 sentences: the problem, who it was for, and what you made.</p>
-<dl class="facts">
-<dt>Type</dt><dd>Solo project</dd>
-<dt>For</dt><dd class="ph">[Course / brief name]</dd>
-<dt>When</dt><dd class="ph">[Month Year]</dd>
-<dt>My role</dt><dd class="ph">[What YOU did, e.g. research, synthesis, prototyping]</dd>
-<dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd>
-</dl>
-<div class="ph-img "><span>Add image: hero image or final design for App Design</span></div>
-</section><section data-page data-id="app-r">
-<h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
-<h3>Research</h3><p class="ph">[Lead with the insight, then mention the method: interviews, observation, survey...]</p>
-<div class="ph-img short"><span>Add image: research photo, sketch or synthesis</span></div>
-<h3>Key decisions</h3><p class="ph">[2-3 real decisions: the options you considered, what you chose and why.]</p>
+<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p></section>
+<section data-page data-id="app-l"><p class="num">02</p><h2 class="underline-draw">App Design</h2><p class="tags">UX Design · UI · Prototyping</p><p class="summary ph">Replace with 2 sentences: the problem, who it was for, and what you made.</p><dl class="facts"><dt>Type</dt><dd>Solo project</dd><dt>For</dt><dd class="ph">[Course / brief name]</dd><dt>When</dt><dd class="ph">[Month Year]</dd>
+<dt>My role</dt><dd class="ph">[What YOU did]</dd><dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd></dl><div class="phones"><div class="phone"><span>screen 1</span></div><div class="phone"><span>screen 2</span></div><div class="phone"><span>screen 3</span></div></div><p class="margin-note">tap through the flow &rarr;</p></section>
+<section data-page data-id="app-r"><h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
+<h3>Research</h3><p class="ph">[Lead with the insight, then the method: interviews, observation, survey...]</p>
+<div class="beforeafter"><div class="ph-img short"><span>Add image: before: old version or competitor</span></div><div class="ph-img short"><span>Add image: after: your design</span></div></div>
+<h3>Key decisions</h3><p class="ph">[2-3 real decisions: options you considered, what you chose and why.]</p>
 <h3>Final design</h3><p class="ph">[Annotated screens or prototype, with the rationale.]</p>
-<div class="ph-img short"><span>Add image: final screens</span></div>
+<div class="ph-img short"><span>Add image: interactive prototype link or GIF</span></div>
 <h3>Testing and outcome</h3><p class="ph">[What users said, what you changed, what you would measure if it shipped.]</p>
 <h3>Reflection</h3><p class="ph">[What you would do differently and why.]</p>
-<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p>
-</section><section data-page data-id="food-l">
-<p class="num">03</p>
-<h2>Food Waste Disposal Inquiry</h2>
-<p class="tags">Making as Inquiry · UX Research</p>
-<p class="summary ph">Replace this with 2 sentences: the question you explored, who you talked to, and what you found.</p>
-<dl class="facts">
-<dt>Type</dt><dd>Solo project</dd>
-<dt>For</dt><dd class="ph">[Course / brief name]</dd>
-<dt>When</dt><dd class="ph">[Month Year]</dd>
-<dt>My role</dt><dd class="ph">[What YOU did, e.g. research, synthesis, prototyping]</dd>
-<dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd>
-</dl>
-<div class="ph-img "><span>Add image: hero image or final design for Food Waste Disposal Inquiry</span></div>
-</section><section data-page data-id="food-r">
-<h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
-<h3>Research</h3><p class="ph">[Lead with the insight, then mention the method: interviews, observation, survey...]</p>
-<div class="ph-img short"><span>Add image: research photo, sketch or synthesis</span></div>
-<h3>Key decisions</h3><p class="ph">[2-3 real decisions: the options you considered, what you chose and why.]</p>
+<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p></section>
+<section data-page data-id="food-l"><p class="num">03</p><h2 class="underline-draw">Food Waste Disposal Inquiry</h2><p class="tags">Making as Inquiry · UX Research</p><p class="summary ph">Replace with 2 sentences: the question you explored, who you talked to, and what you found.</p><blockquote class="pull ph">[The big question you asked, in your own words]</blockquote><dl class="facts"><dt>Type</dt><dd>Solo project</dd><dt>For</dt><dd class="ph">[Course / brief name]</dd><dt>When</dt><dd class="ph">[Month Year]</dd>
+<dt>My role</dt><dd class="ph">[What YOU did]</dd><dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd></dl><div class="ph-img tall"><span>Add image: photo of your making / experiment</span></div></section>
+<section data-page data-id="food-r"><div class="steps"><div class="step"><b>1</b> Ask<br><small class="ph">[question]</small></div><span class="arrow-s">&rarr;</span><div class="step"><b>2</b> Make<br><small class="ph">[what you made]</small></div><span class="arrow-s">&rarr;</span><div class="step"><b>3</b> Learn<br><small class="ph">[what you found]</small></div></div><h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
+<h3>Research</h3><p class="ph">[Lead with the insight, then the method: interviews, observation, survey...]</p>
+<div class="ph-img short"><span>Add image: making process photo</span></div>
+<h3>Key decisions</h3><p class="ph">[2-3 real decisions: options you considered, what you chose and why.]</p>
 <h3>Final design</h3><p class="ph">[Annotated screens or prototype, with the rationale.]</p>
-<div class="ph-img short"><span>Add image: final screens</span></div>
+
 <h3>Testing and outcome</h3><p class="ph">[What users said, what you changed, what you would measure if it shipped.]</p>
 <h3>Reflection</h3><p class="ph">[What you would do differently and why.]</p>
-<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p>
-</section><section data-page data-id="puncs-l">
-<p class="num">04</p>
-<h2>P.U.N.C.S</h2>
-<p class="tags">UX Research · UX Design</p>
-<p class="summary ph">Replace this with 2 sentences: the organisation, the problem, and what your team made.</p>
-<dl class="facts">
-<dt>Type</dt><dd>Group project</dd>
-<dt>For</dt><dd class="ph">Plumstead Urban Nature Corridor Society</dd>
-<dt>When</dt><dd class="ph">[Month Year]</dd>
-<dt>My role</dt><dd class="ph">[What YOU did, e.g. research, synthesis, prototyping]</dd>
-<dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd>
-</dl>
-<div class="ph-img "><span>Add image: hero image or final design for P.U.N.C.S</span></div>
-</section><section data-page data-id="puncs-r">
-<h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
-<h3>Research</h3><p class="ph">[Lead with the insight, then mention the method: interviews, observation, survey...]</p>
-<div class="ph-img short"><span>Add image: research photo, sketch or synthesis</span></div>
-<h3>Key decisions</h3><p class="ph">[2-3 real decisions: the options you considered, what you chose and why.]</p>
+<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p></section>
+<section data-page data-id="puncs-l"><p class="num">04</p><h2 class="underline-draw">P.U.N.C.S</h2><p class="tags">UX Research · UX Design</p><p class="summary ph">Replace with 2 sentences: the organisation, the problem, and what your team made.</p><div class="team"><p class="hand">The team</p><p class="ph">[Names / number of people]</p></div><div class="mine"><p class="hand">What I did</p><p class="ph">[Your individual contribution: be specific. e.g. led field observations, wrote design criteria, built prototype 1]</p></div><dl class="facts"><dt>Type</dt><dd>Group project</dd><dt>For</dt><dd class="ph">Plumstead Urban Nature Corridor Society</dd><dt>When</dt><dd class="ph">[Month Year]</dd>
+<dt>My role</dt><dd class="ph">[What YOU did]</dd><dt>Tools</dt><dd class="ph">[Figma, Miro, ...]</dd></dl><div class="ph-img short"><span>Add image: photo from the site or hero image</span></div></section>
+<section data-page data-id="puncs-r"><h3>The problem</h3><p class="ph">[Who was affected, what was going wrong, and the constraints.]</p>
+<h3>Research</h3><p class="ph">[Lead with the insight, then the method: interviews, observation, survey...]</p>
+<div class="sticky-wall"><div class="sticky g" style="--r:-2deg"><span class="pin"></span>What the organisation needed: [add]</div><div class="sticky y" style="--r:2deg"><span class="pin"></span>What we noticed on site: [add]</div></div>
+<h3>Key decisions</h3><p class="ph">[2-3 real decisions: options you considered, what you chose and why.]</p>
 <h3>Final design</h3><p class="ph">[Annotated screens or prototype, with the rationale.]</p>
-<div class="ph-img short"><span>Add image: final screens</span></div>
+<div class="ph-img short"><span>Add image: prototype</span></div>
 <h3>Testing and outcome</h3><p class="ph">[What users said, what you changed, what you would measure if it shipped.]</p>
 <h3>Reflection</h3><p class="ph">[What you would do differently and why.]</p>
-<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p>
-</section>
+<p class="link"><a href="#" class="ph">[Link to full process book / prototype]</a></p></section>
 
 <section data-page data-id="about-l">
-<h2>A little beyond the projects <svg class="doodle sparkle" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 C21 14 26 19 38 20 C26 21 21 26 20 38 C19 26 14 21 2 20 C14 19 19 14 20 2Z" fill="none" stroke="#1d2b4a" stroke-width="1.6" stroke-linejoin="round"/></svg></h2>
+<h2 class="underline-draw">A little beyond the projects <svg class="doodle sparkle" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 C21 14 26 19 38 20 C26 21 21 26 20 38 C19 26 14 21 2 20 C14 19 19 14 20 2Z" fill="#f2c14e" fill-opacity=".55" stroke="#1d2b4a" stroke-width="1.8" stroke-linejoin="round"/></svg></h2>
 <p>My interest in UX grew out of studying product design and psychology. In psychology, I especially enjoyed exploring consumer behaviour and understanding what shapes people's thoughts, decisions, and actions. In product design, I loved finding practical solutions to problems.</p>
 <p>Discovering UX felt like bringing those two interests together. It gave me a way to combine my curiosity about people with my love of problem-solving, to design solutions that make everyday life a little easier.</p>
+<p class="margin-note">psychology + product design = UX <svg class="doodle arrow" viewBox="0 0 90 50" aria-hidden="true"><path d="M4 30 C25 5 55 5 80 24 M80 24 L66 18 M80 24 L72 38" fill="none" stroke="#1d2b4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></p><svg class="deco coffee" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="none" stroke="#b58a5a" stroke-opacity=".28" stroke-width="7"/><circle cx="60" cy="60" r="38" fill="none" stroke="#b58a5a" stroke-opacity=".14" stroke-width="3"/></svg>
 </section>
 <section data-page data-id="about-r">
 <div class="photo-wrap small"><div class="tape t1"></div><div class="photo ph-img"><span>Add a second photo or sketch</span></div></div>
 <h3>Outside of design</h3>
-<p>You'll usually find me drawing, gaming, or getting lost in a good book.</p>
-<h3>What I'm looking for</h3>
-<p class="ph">[UX design and UX research internships. Add dates, location and anything you want to learn.]</p>
-<h3>Skills and tools</h3>
-<p class="ph">[Figma, Miro, user interviews, usability testing, synthesis, prototyping...]</p>
+<p>You'll usually find me <span class="circled">drawing</span>, gaming, or getting lost in a good book.</p>
+<h3>What I'm looking for</h3><p class="ph">[UX design and UX research internships. Add dates, location and what you want to learn.]</p>
+<h3>Skills and tools</h3><p class="ph">[Figma, Miro, user interviews, usability testing, synthesis, prototyping...]</p>
 </section>
 
 <section data-page data-id="contact-l">
-<h2>Let's get in touch</h2>
+<h2 class="underline-draw">Let's get in touch</h2>
 <ul class="links">
-<li><a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></li>
-<li><a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a></li>
-<li><a href="assets/Zaira-Khanom-CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a></li>
+<li><a class="scribble" href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></li>
+<li><a class="scribble" href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a class="scribble" href="assets/Zaira-Khanom-CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a></li>
 </ul>
+<div class="sticky y" style="--r:-2deg"><span class="pin"></span>Open to UX design and UX research internships</div><svg class="deco clip" viewBox="0 0 30 80" aria-hidden="true"><path d="M10 40 V14 a7 7 0 0 1 14 0 V60 a11 11 0 0 1 -22 0 V20" fill="none" stroke="#8a9bb5" stroke-width="3" stroke-linecap="round"/></svg>
 </section>
 <section data-page data-id="contact-r">
-<p class="note big">thanks for flicking through!</p>
-<svg class="doodle butterfly" viewBox="0 0 60 50" aria-hidden="true"><path d="M30 25 C20 5 2 8 6 24 C8 34 20 36 30 27 C40 36 52 34 54 24 C58 8 40 5 30 25Z M30 20 V40" fill="none" stroke="#1d2b4a" stroke-width="1.6" stroke-linecap="round"/></svg>
-<p class="note">Last page. <a href="#home" data-go="home">Back to the start</a></p>
+<p class="note big">thanks for flicking through!</p><svg class="doodle butterfly" viewBox="0 0 60 50" aria-hidden="true"><path d="M30 25 C20 5 2 8 6 24 C8 34 20 36 30 27 C40 36 52 34 54 24 C58 8 40 5 30 25Z M30 20 V40" fill="#f2c14e" fill-opacity=".45" stroke="#1d2b4a" stroke-width="1.8" stroke-linecap="round"/></svg>
+<p class="note">Last page. <a class="scribble" href="#home" data-go="home">Back to the start</a></p><svg class="deco star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L24 15 L37 15 L27 23 L31 36 L20 28 L9 36 L13 23 L3 15 L16 15Z" fill="#e8a0a0" fill-opacity=".6" stroke="#1d2b4a" stroke-width="1.6" stroke-linejoin="round"/></svg>
 </section>
 </div>
 <script src="script.js"></script>
